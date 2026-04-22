@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="formato.xsl"?>
+<biblioteca>
+
+  <libro id="libro-001">
+    <titulo>El nombre del viento</titulo>
+    <autor>Patrick Rothfuss</autor>
+    <anio>2007</anio>
+    <paginas>662</paginas>
+    <sinopsis>
+      Kvothe, el mago más temido de su época, narra en primera persona su propia vida:
+      su infancia como hijo de actores ambulantes, su paso por la Universidad de magia
+      y su búsqueda obsesiva de los Chandrian, los seres que destruyeron a su familia.
+      Una obra maestra de la fantasía épica moderna que mezcla música, magia y misterio.
+    </sinopsis>
+  </libro>
+
+  <libro id="libro-002">
+    <titulo>1984</titulo>
+    <autor>George Orwell</autor>
+    <anio>1949</anio>
+    <paginas>328</paginas>
+    <sinopsis>
+      En un futuro distópico dominado por el Partido y su líder omnipresente el Gran Hermano,
+      Winston Smith trabaja reescribiendo la historia para el Ministerio de la Verdad.
+      Un día decide rebelarse en secreto contra el sistema totalitario. Considerada una de
+      las novelas políticas más influyentes del siglo XX, advierte sobre los peligros
+      de la vigilancia masiva y la manipulación del lenguaje y la memoria.
+    </sinopsis>
+  </libro>
+
+  <libro id="libro-003">
+    <titulo>Cien años de soledad</titulo>
+    <autor>Gabriel García Márquez</autor>
+    <anio>1967</anio>
+    <paginas>471</paginas>
+    <sinopsis>
+      La saga de la familia Buendía a lo largo de siete generaciones en el mítico pueblo
+      de Macondo. Premio Nobel de Literatura, esta novela es el máximo exponente del
+      realismo mágico latinoamericano. García Márquez teje una historia donde lo
+      extraordinario convive con lo cotidiano, explorando temas como el amor, la guerra,
+      la soledad y el inevitable paso del tiempo.
+    </sinopsis>
+  </libro>
+
+  <libro id="libro-004">
+    <titulo>El Señor de los Anillos</titulo>
+    <autor>J.R.R. Tolkien</autor>
+    <anio>1954</anio>
+    <paginas>1216</paginas>
+    <sinopsis>
+      La obra cumbre de la fantasía occidental. El hobbit Frodo Bolsón debe destruir el
+      Anillo Único forjado por el Señor Oscuro Sauron antes de que caiga en sus manos.
+      Acompañado por la Comunidad del Anillo, emprende un viaje épico por la Tierra Media.
+      Tolkien creó no solo una novela sino un mundo completo con lenguas, mapas e historia propia.
+    </sinopsis>
+  </libro>
+
+  <libro id="libro-005">
+    <titulo>Don Quijote de la Mancha</titulo>
+    <autor>Miguel de Cervantes</autor>
+    <anio>1605</anio>
+    <paginas>863</paginas>
+    <sinopsis>
+      Considerada la primera novela moderna de la literatura occidental y la obra cumbre
+      en lengua española. Alonso Quijano, un hidalgo manchego que enloquece leyendo libros
+      de caballerías, se convierte en el caballero Don Quijote de la Mancha y sale a vivir
+      aventuras con su fiel escudero Sancho Panza. Una reflexión profunda sobre la realidad,
+      la ilusión y la condición humana.
+    </sinopsis>
+  </libro>
+
+</biblioteca>
